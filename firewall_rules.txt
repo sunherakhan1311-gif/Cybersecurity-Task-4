@@ -1,0 +1,29 @@
+CYBERSECURITY INTERNSHIP – TASK 4
+Setup and Use a Firewall on Windows
+
+1. Firewall Tool:
+   Windows Defender Firewall with Advanced Security.
+
+2. Rule Name:
+   Block Telnet Port 23
+
+3. Rule Configuration:
+   Direction: Inbound
+   Protocol: TCP
+   Local Port: 23
+   Remote Port: Any
+   Action: Block the connection
+   Profile: Domain, Private, Public
+   Enabled: Yes
+
+4. Verification:
+   The firewall rule was successfully verified using Windows PowerShell.
+
+5. Testing:
+   The TCP protocol and local port 23 configuration were confirmed.
+
+6. Cleanup:
+   The temporary firewall rule was removed after verification.
+
+Result:
+   Successfully configured, verified, and removed a temporary inbound firewall rule.
